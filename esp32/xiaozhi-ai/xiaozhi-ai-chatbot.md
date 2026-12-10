@@ -431,11 +431,7 @@ Save changes after editing.
 3. Wait for the wake response.
 4. Ask a short question to test the microphone, speaker, network, and model connection.
 
-![Xiaozhi conversation demo](./media/xiaozhi-chat-conversations-preview.gif)
-
 https://github.com/user-attachments/assets/8d85213d-7f59-4d22-a75e-c4d8c4f5e349
-
-**[Download or open the full MP4](./media/xiaozhi-chat-conversations.mp4)**
 
 # Troubleshooting
 
