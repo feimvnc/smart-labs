@@ -431,10 +431,9 @@ Save changes after editing.
 3. Wait for the wake response.
 4. Ask a short question to test the microphone, speaker, network, and model connection.
 
-<video controls width="720">
-  <source src="./media/xiaozhi-chat-conversations.mp4" type="video/mp4">
-  Your browser does not support the HTML video element.
-</video>
+[![Xiaozhi conversation demo](./media/xiaozhi-chat-conversations-preview.jpg)](./media/xiaozhi-chat-conversations.mp4)
+
+**[Play the Xiaozhi conversation demo](./media/xiaozhi-chat-conversations.mp4)**
 
 # Troubleshooting
 
